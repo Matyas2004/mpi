@@ -1,6 +1,6 @@
 # Home
 
-![Image title](./assets/ag1-skripta-with-hookers.png){ align=center }
+![Image title](./assets/mpi_meme.jpg){ align=center }
 
 ---
 
