@@ -2,7 +2,7 @@
 
 ---
 
-### You can report any issues [**here**](https://github.com/matyas2004/mpi/issues/new)
+### You can report any issues [**here**](https://github.com/matyas2004/mpi/issues)
 
 ---
 
